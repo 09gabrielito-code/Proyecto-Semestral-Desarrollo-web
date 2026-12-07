@@ -20,9 +20,7 @@ Sistema web de gestión de capital humano: colaboradores, cargos firmados digita
 
 | Recurso | URL |
 |---|---|
-| **Video explicativo del proyecto** | https://__URL_DEL_VIDEO__ *(completar)* |
-| **Backup de la base de datos** | https://__URL_DEL_BACKUP__/capital_humano.sql *(completar)* |
-| **Repositorio** | https://github.com/__USUARIO__/capital_humano *(completar)* |
+| **Repositorio** | https://github.com/09gabrielito-code/Proyecto-Semestral-Desarrollo-web |
 | **Documentación del sistema (Word)** | [`docs/Documentacion_Capital_Humano.docx`](docs/Documentacion_Capital_Humano.docx) |
 | **Documentación con diagramas UML (Markdown)** | [`docs/DOCUMENTACION.md`](docs/DOCUMENTACION.md) |
 
